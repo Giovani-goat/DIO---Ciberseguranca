@@ -1,0 +1,18 @@
+AUDITORIA OFFLINE DE WORDLIST — SOMENTE DADOS DE TESTE
+Arquivo: senhas-fracas-exemplo.txt
+--------------------------------------------------------------------
+01. FRACA              | menos de 8 caracteres; senha muito comum; somente números
+02. FRACA              | senha muito comum
+03. FRACA              | menos de 8 caracteres; senha muito comum
+04. FRACA              | padrão previsível
+05. FRACA              | menos de 8 caracteres; senha muito comum
+06. FRACA              | menos de 8 caracteres; senha muito comum
+07. REVISAR            | não atende ao critério didático de senha forte
+08. MENOS PREVISÍVEL   | comprimento maior e variedade de caracteres
+--------------------------------------------------------------------
+Resumo:
+  FRACA: 6
+  REVISAR: 1
+  MENOS PREVISÍVEL: 1
+
+Nota: heurística educativa; não mede entropia nem testa autenticação.
